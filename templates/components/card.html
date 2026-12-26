@@ -1,0 +1,19 @@
+{% load static %}
+<article class="tour-card">
+  <a class="tour-image-link" href="{% url 'tour_list' %}" aria-label="{{ item.title }} турын көру">
+    <img class="tour-image" src="{% static item.image %}" alt="{{ item.alt }}" loading="lazy" width="640" height="420">
+  </a>
+  <div class="tour-card-body">
+    <div class="card-topline">
+      {% include "components/badge.html" with label=item.tag %}
+      <span class="spots"><span aria-hidden="true">●</span> {{ item.spots }} орын қалды</span>
+    </div>
+    <h3><a href="{% url 'tour_list' %}">{{ item.title }}</a></h3>
+    <p class="tour-region"><span aria-hidden="true">⌖</span> {{ item.region }}</p>
+    <div class="card-bottom">
+      <div><span class="meta-label">Ұзақтығы</span><strong>{{ item.days }} күн</strong></div>
+      <div class="price"><span class="meta-label">Бағасы</span><strong>{{ item.price }} ₸</strong></div>
+    </div>
+    {% include "components/button.html" with href=tour_url label="Турды көру" extra_class="button-card" %}
+  </div>
+</article>

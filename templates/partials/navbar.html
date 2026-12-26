@@ -1,0 +1,19 @@
+{% load static %}
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="brand" href="{% url 'home' %}" aria-label="TourKZ — басты бет">
+      <span class="brand-mark" aria-hidden="true">T</span><span>Tour<span class="brand-accent">KZ</span></span>
+    </a>
+    <button class="icon-button menu-toggle" type="button" aria-label="Мәзірді ашу" aria-expanded="false" aria-controls="primary-navigation">
+      <span class="menu-lines" aria-hidden="true"></span>
+    </button>
+    <nav class="navigation" id="primary-navigation" aria-label="Негізгі навигация">
+      <a href="{% url 'home' %}" {% if request.resolver_match.url_name == 'home' %}aria-current="page"{% endif %}>Басты бет</a>
+      <a href="{% url 'tour_list' %}" {% if request.resolver_match.url_name == 'tour_list' %}aria-current="page"{% endif %}>Турлар</a>
+      <a href="{% url 'tour_list' %}#about">Біз туралы</a>
+    </nav>
+    <button class="icon-button theme-toggle" type="button" aria-label="Қараңғы тақырыпты қосу" aria-pressed="false">
+      <span class="theme-icon" aria-hidden="true">☾</span>
+    </button>
+  </div>
+</header>

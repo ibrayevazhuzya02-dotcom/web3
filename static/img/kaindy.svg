@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="Қазақстан табиғатының иллюстрациясы">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#b2c7b7"/><stop offset="1" stop-color="#dbe8dd"/></linearGradient></defs>
+<rect width="640" height="420" fill="url(#sky)"/><circle cx="510" cy="75" r="35" fill="#fff0c9" opacity=".75"/><path d="M0 220 120 80 240 220 350 70 490 225 580 115 640 230V420H0Z" fill="#547b68"/><path d="M0 270 180 210 310 265 470 200 640 270V420H0Z" fill="#315849"/><path d="M0 280Q150 250 320 285T640 280V420H0Z" fill="#6da6a0"/><g stroke="#d9e2d2" stroke-width="7" stroke-linecap="round"><path d="M190 250 185 115M185 165 150 125M185 185 220 140M330 270 345 95M345 145 310 110M345 180 380 135M480 255 470 125M470 175 440 145"/></g>
+</svg>

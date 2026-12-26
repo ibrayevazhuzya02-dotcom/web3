@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+{% load static %}
+{% block title %}Басты бет — TourKZ{% endblock %}
+{% block content %}
+<section class="hero">
+  <div class="hero-glow" aria-hidden="true"></div>
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <span class="eyebrow"><span class="eyebrow-dot"></span> ҚАЗАҚСТАНДЫ АШУ УАҚЫТЫ</span>
+      <h1>Қазақстанды бірге <span>аралайық.</span></h1>
+      <p>Күнделікті күйбеңнен алыстап, табиғаттың таңғажайып сұлулығын сезініңіз. Есте қаларлық сапар осы жерден басталады.</p>
+      {% include "components/button.html" with href="/tours/" label="Барлық турларды көру" %}
+      <div class="hero-note"><span class="avatar-stack" aria-hidden="true"><i>А</i><i>М</i><i>Д</i></span><span><strong>1 200+</strong><br>саяхатшы бізбен бірге</span></div>
+    </div>
+    <div class="hero-visual">
+      <img src="{% static 'img/photos/charyn.jpg' %}" alt="Шарын каньонының күн сәулесі түскен қызыл жартастары" width="720" height="620">
+      <div class="floating-card"><span class="floating-icon" aria-hidden="true">✦</span><div><strong>Шарын каньоны</strong><small>Алматы облысы · 1 күн</small></div></div>
+      <span class="hero-stamp" aria-hidden="true">EXPLORE<br>KAZAKHSTAN</span>
+    </div>
+  </div>
+</section>
+<section class="section featured-section">
+  <div class="container">
+    <div class="section-heading">
+      <div><span class="eyebrow">БІЗ ҰСЫНАТЫН БАҒЫТТАР</span><h2>Танымал турлар</h2><p>Келесі демалысыңызға шабыт беретін бағыттар.</p></div>
+      <a class="text-link" href="{% url 'tour_list' %}">Барлық турлар <span aria-hidden="true">→</span></a>
+    </div>
+    <div class="tour-grid">
+      {% for item in featured_tours %}
+        {% include "components/card.html" with item=item %}
+      {% endfor %}
+    </div>
+  </div>
+</section>
+<section class="cta-section">
+  <div class="container cta-panel"><div><span class="eyebrow">ӨЗ САПАРЫҢДЫ ТАҢДА</span><h2>Жаңа әсерлерге дайынсыз ба?</h2><p>Қазақстанның ең көрікті жерлері сізді күтеді.</p></div>{% include "components/button.html" with href="/tours/" label="Саяхатты бастау" %}</div>
+</section>
+{% endblock %}

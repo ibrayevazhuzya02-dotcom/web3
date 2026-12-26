@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+/* Tailwind CSS v4 scans Django templates for utility classes. */
+@source "../../templates/**/*.html";
+@source "../../tours/**/*.py";
+
+@theme {
+  --font-sans: "Inter", "Segoe UI", system-ui, sans-serif;
+  --color-bg: #f6f7f2;
+  --color-surface: #ffffff;
+  --color-fg: #17251f;
+  --color-muted: #6f7d74;
+  --color-primary: #1f684c;
+  --color-primary-dark: #164d39;
+  --color-border: #e4e9e2;
+  --color-danger: #b54747;
+  --radius-card: 1.25rem;
+  --radius-control: 0.75rem;
+  --spacing-page: 1.25rem;
+}
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Dark-mode design token overrides. Keep names aligned with Figma Variables. */
+.dark {
+  --color-bg: #111a16;
+  --color-surface: #1b2821;
+  --color-fg: #edf4ee;
+  --color-muted: #a5b2a8;
+  --color-primary: #8bc6a5;
+  --color-primary-dark: #b1dfc4;
+  --color-border: #34443a;
+  --color-danger: #f09a9a;
+}

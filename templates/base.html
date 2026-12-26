@@ -1,0 +1,21 @@
+{% load static %}
+<!doctype html>
+<html lang="kk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Қазақстанның көрікті жерлеріне арналған туристік турлар.">
+  <meta name="theme-color" content="#f6f7f2">
+  <title>{% block title %}TourKZ — Қазақстанға саяхат{% endblock %}</title>
+  <link rel="stylesheet" href="{% static 'css/app.css' %}">
+  <script defer src="{% static 'js/app.js' %}"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Мазмұнға өту</a>
+  {% include "partials/navbar.html" %}
+  <main id="main-content" tabindex="-1">
+    {% block content %}{% endblock %}
+  </main>
+  {% include "partials/footer.html" %}
+</body>
+</html>

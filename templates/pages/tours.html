@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% load static %}
+{% block title %}Турлар — TourKZ{% endblock %}
+{% block content %}
+<section class="page-hero">
+  <div class="container"><span class="eyebrow">БАРЛЫҚ БАҒЫТТАР</span><h1>Өзіңізге лайық <span>саяхатты</span> табыңыз.</h1><p>Қазақстанның әр аймағындағы ерекше орындар мен есте қаларлық маршруттар.</p><div class="results-line"><span>{{ tours|length }} дайын бағыт</span><span class="results-decoration" aria-hidden="true"></span><span>Табиғат · Мәдениет · Демалыс</span></div></div>
+</section>
+<section class="section tours-section">
+  <div class="container">
+    <div class="section-heading compact-heading"><div><h2>Турлар каталогы</h2><p>Сапарыңызды таңдаңыз.</p></div><span class="catalog-count">{{ tours|length }} тур</span></div>
+    <div class="tour-grid">
+      {% for item in tours %}
+        {% include "components/card.html" with item=item %}
+      {% empty %}
+        <p>Әзірге турлар жоқ.</p>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endblock %}
